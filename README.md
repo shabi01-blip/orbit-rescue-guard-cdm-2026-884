@@ -26,3 +26,5 @@ The tool brings together:
 ## Team & Camp Details
 - **Team Name:** [Your Team Name]
 - **Event:** 3rd BSCF National Astronomy Camp 2026 — Secondary Group (Track A: Working Prototype)
+- ## Prototype Notes
+This web prototype is built for educational decision-support and demonstration purposes for **CDM-2026-884** (**Meghna-Sat 1** vs. **SL-16 DEB**), and does not represent live operational spacecraft commands.
